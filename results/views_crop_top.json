@@ -1,0 +1,13 @@
+{
+  "view": "crop",
+  "rule": "top",
+  "margin": 0.2,
+  "seconds": 26.271569100004854,
+  "path": "crop_top.npy",
+  "share_with_box_by_fold": {
+    "excluded": 1.0,
+    "test": 0.9971,
+    "train": 0.994,
+    "val": 0.9931
+  }
+}

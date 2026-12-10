@@ -1,0 +1,105 @@
+config,design,n,full
+iatft_crop,Arabic,2264,75.05889281507658
+iatft_crop,No numerals,1121,67.67766874814156
+iatft_crop,Roman,1860,76.21863799283153
+iatft_crop,none,2,33.33333333333333
+iatft_crop_f50,Arabic,2264,72.58539458186102
+iatft_crop_f50,No numerals,1121,65.5961938745168
+iatft_crop_f50,Roman,1860,73.02867383512545
+iatft_crop_f50,none,2,33.33333333333333
+iatft_crop_f25,Arabic,2264,72.3645465253239
+iatft_crop_f25,No numerals,1121,65.23936961046684
+iatft_crop_f25,Roman,1860,72.5089605734767
+iatft_crop_f25,none,2,50.0
+iatft_crop_f10,Arabic,2264,72.67373380447584
+iatft_crop_f10,No numerals,1121,64.49598572702943
+iatft_crop_f10,Roman,1860,70.21505376344086
+iatft_crop_f10,none,2,50.0
+iat_released_crop,Arabic,2264,70.53886925795054
+iat_released_crop,No numerals,1121,62.08742194469223
+iat_released_crop,Roman,1860,70.05376344086022
+iat_released_crop,none,2,50.0
+r50_synth2real,Arabic,2264,64.8851590106007
+r50_synth2real,No numerals,1121,58.251561106155215
+r50_synth2real,Roman,1860,68.51254480286738
+r50_synth2real,none,2,16.666666666666664
+cnxt_crop,Arabic,2264,56.78739693757361
+cnxt_crop,No numerals,1121,53.96966993755575
+cnxt_crop,Roman,1860,60.896057347670244
+cnxt_crop,none,2,33.33333333333333
+r50_crop_ls,Arabic,2264,56.139575971731446
+r50_crop_ls,No numerals,1121,52.809991079393406
+r50_crop_ls,Roman,1860,61.82795698924731
+r50_crop_ls,none,2,50.0
+lrcheck_r50_1e-3,Arabic,2264,54.726148409893995
+lrcheck_r50_1e-3,No numerals,1121,48.26048171275647
+lrcheck_r50_1e-3,Roman,1860,59.73118279569892
+lrcheck_r50_1e-3,none,2,50.0
+r50_crop,Arabic,2264,54.16666666666667
+r50_crop,No numerals,1121,48.61730597680642
+r50_crop,Roman,1860,57.8494623655914
+r50_crop,none,2,33.33333333333333
+r50_crop_noaug,Arabic,2264,49.381625441696116
+r50_crop_noaug,No numerals,1121,49.24174843889384
+r50_crop_noaug,Roman,1860,55.00000000000001
+r50_crop_noaug,none,2,0.0
+lrcheck_r50_1e-4,Arabic,2264,48.01236749116608
+lrcheck_r50_1e-4,No numerals,1121,45.76271186440678
+lrcheck_r50_1e-4,Roman,1860,51.82795698924731
+lrcheck_r50_1e-4,none,2,50.0
+mbv3_crop,Arabic,2264,43.19787985865724
+mbv3_crop,No numerals,1121,43.11626523936961
+mbv3_crop,Roman,1860,49.53405017921146
+mbv3_crop,none,2,16.666666666666664
+r18_crop,Arabic,2264,40.9452296819788
+r18_crop,No numerals,1121,38.774903360095145
+r18_crop,Roman,1860,43.27956989247312
+r18_crop,none,2,16.666666666666664
+r50_crop_f50,Arabic,2264,39.35512367491166
+r50_crop_f50,No numerals,1121,36.15819209039548
+r50_crop_f50,Roman,1860,42.222222222222214
+r50_crop_f50,none,2,0.0
+r50_synthonly,Arabic,2264,42.446996466431095
+r50_synthonly,No numerals,1121,38.62622658340767
+r50_synthonly,Roman,1860,34.35483870967742
+r50_synthonly,none,2,0.0
+smallcnn_crop,Arabic,2264,36.52826855123675
+smallcnn_crop,No numerals,1121,36.36633957775795
+smallcnn_crop,Roman,1860,40.51971326164875
+smallcnn_crop,none,2,0.0
+r50_crop_joint,Arabic,2264,34.305064782096586
+r50_crop_joint,No numerals,1121,34.01724650609575
+r50_crop_joint,Roman,1860,36.68458781362007
+r50_crop_joint,none,2,0.0
+iatft_full,Arabic,2264,41.887514723203765
+iatft_full,No numerals,1121,24.739815640796905
+iatft_full,Roman,1860,32.83154121863799
+iatft_full,none,2,50.0
+iatin_crop,Arabic,2264,29.151943462897528
+iatin_crop,No numerals,1121,29.081177520071368
+iatin_crop,Roman,1860,31.541218637992834
+iatin_crop,none,2,0.0
+r50_crop_f25,Arabic,2264,19.243227326266194
+r50_crop_f25,No numerals,1121,18.465655664585192
+r50_crop_f25,Roman,1860,20.21505376344086
+r50_crop_f25,none,2,0.0
+iat_released_full,Arabic,2264,25.0
+iat_released_full,No numerals,1121,12.221231043710972
+iat_released_full,Roman,1860,14.46236559139785
+iat_released_full,none,2,50.0
+r50_full,Arabic,2264,13.751472320376912
+r50_full,No numerals,1121,8.47457627118644
+r50_full,Roman,1860,10.896057347670249
+r50_full,none,2,0.0
+r50_crop_f10,Arabic,2264,5.491755005889281
+r50_crop_f10,No numerals,1121,4.608980077311924
+r50_crop_f10,Roman,1860,4.874551971326165
+r50_crop_f10,none,2,0.0
+vlm_Qwen2-VL-2B-Instruct_full,Arabic,2264,1.8551236749116609
+vlm_Qwen2-VL-2B-Instruct_full,No numerals,1121,2.230151650312221
+vlm_Qwen2-VL-2B-Instruct_full,Roman,1860,1.3978494623655915
+vlm_Qwen2-VL-2B-Instruct_full,none,2,0.0
+vlm_Qwen2-VL-2B-Instruct_crop,Arabic,2264,1.0600706713780919
+vlm_Qwen2-VL-2B-Instruct_crop,No numerals,1121,1.4272970561998217
+vlm_Qwen2-VL-2B-Instruct_crop,Roman,1860,1.129032258064516
+vlm_Qwen2-VL-2B-Instruct_crop,none,2,0.0

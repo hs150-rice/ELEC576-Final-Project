@@ -1,0 +1,77 @@
+{
+  "n_rows": 12483,
+  "by_split": {
+    "train": 7236,
+    "test": 5247
+  },
+  "by_fold": {
+    "train": 6511,
+    "test": 5247,
+    "val": 724,
+    "excluded": 1
+  },
+  "by_source_split": {
+    "test": {
+      "CC12M": 0,
+      "ClockMovies": 1244,
+      "ImageNet": 0,
+      "OpenImages": 1940,
+      "SBU": 0,
+      "VisualGenome": 0,
+      "coco2017": 2063
+    },
+    "train": {
+      "CC12M": 3677,
+      "ClockMovies": 0,
+      "ImageNet": 780,
+      "OpenImages": 0,
+      "SBU": 1533,
+      "VisualGenome": 1246,
+      "coco2017": 0
+    }
+  },
+  "hash_matches_sha256_of_bytes": 1.0,
+  "duplicate_bytes_within_split": 22,
+  "same_bytes_in_train_and_test": 1,
+  "duplicate_groups_with_different_times": 3,
+  "hour_range": [
+    0,
+    15
+  ],
+  "minute_range": [
+    0,
+    59
+  ],
+  "transformation": {
+    "Normal": 12060,
+    "Partial": 405,
+    "Flipped": 18
+  },
+  "clock_type": {
+    "Wall clocks": 4046,
+    "Tower clocks": 1913,
+    "ETC": 1893,
+    "Alarm/Desk clocks": 1501,
+    "Wristwatches": 1238,
+    "Post clocks": 999,
+    "Graphic/Illustrated": 893
+  },
+  "environment": {
+    "Outdoor": 5319,
+    "Indoor": 4709,
+    "Unknown": 2455
+  },
+  "ampm": {
+    "PM": 4298,
+    "AM": 3012
+  },
+  "img_format": {
+    "JPEG": 11239,
+    "PNG": 1244
+  },
+  "share_at_10_10": 0.029960746615396938,
+  "median_size": [
+    512.0,
+    512.0
+  ]
+}

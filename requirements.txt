@@ -1,0 +1,15 @@
+# Python 3.12; install torch and torchvision from https://download.pytorch.org/whl/cu130 for CUDA
+torch>=2.6
+torchvision>=0.21
+kornia>=0.7
+einops
+opencv-python-headless
+numpy
+pandas
+pyarrow
+pillow
+scipy
+matplotlib
+huggingface_hub
+transformers>=4.56
+accelerate

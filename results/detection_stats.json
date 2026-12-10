@@ -1,0 +1,8 @@
+{
+  "detector": "torchvision fasterrcnn_resnet50_fpn_v2, COCO_V1 weights",
+  "images": 12483,
+  "seconds": 1683.6433730999997,
+  "images_with_clock_box_score_ge_0.05": 12424,
+  "images_with_clock_box_score_ge_0.5": 12277,
+  "boxes": 28438
+}

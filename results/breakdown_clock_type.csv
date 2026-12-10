@@ -1,0 +1,183 @@
+config,clock_type,n,full
+iatft_crop,Alarm/Desk clocks,467,78.30121341898644
+iatft_crop,ETC,264,64.8989898989899
+iatft_crop,Graphic/Illustrated,59,72.31638418079096
+iatft_crop,Post clocks,575,79.30434782608695
+iatft_crop,Tower clocks,699,77.44396757272293
+iatft_crop,Wall clocks,2540,79.89501312335958
+iatft_crop,Wristwatches,643,41.99066874027994
+iatft_crop_f50,Alarm/Desk clocks,467,75.01784439685939
+iatft_crop_f50,ETC,264,62.121212121212125
+iatft_crop_f50,Graphic/Illustrated,59,74.01129943502825
+iatft_crop_f50,Post clocks,575,77.5072463768116
+iatft_crop_f50,Tower clocks,699,73.91511683357179
+iatft_crop_f50,Wall clocks,2540,77.49343832020999
+iatft_crop_f50,Wristwatches,643,38.72472783825816
+iatft_crop_f25,Alarm/Desk clocks,467,75.01784439685937
+iatft_crop_f25,ETC,264,60.35353535353535
+iatft_crop_f25,Graphic/Illustrated,59,71.75141242937852
+iatft_crop_f25,Post clocks,575,77.04347826086956
+iatft_crop_f25,Tower clocks,699,73.05674773485931
+iatft_crop_f25,Wall clocks,2540,77.46719160104986
+iatft_crop_f25,Wristwatches,643,38.25816485225505
+iatft_crop_f10,Alarm/Desk clocks,467,74.66095645967167
+iatft_crop_f10,ETC,264,59.97474747474747
+iatft_crop_f10,Graphic/Illustrated,59,71.75141242937852
+iatft_crop_f10,Post clocks,575,77.73913043478261
+iatft_crop_f10,Tower clocks,699,70.95851216022889
+iatft_crop_f10,Wall clocks,2540,76.50918635170603
+iatft_crop_f10,Wristwatches,643,37.27319854847071
+iat_released_crop,Alarm/Desk clocks,467,75.37473233404711
+iat_released_crop,ETC,264,58.71212121212122
+iat_released_crop,Graphic/Illustrated,59,67.79661016949152
+iat_released_crop,Post clocks,575,74.08695652173914
+iat_released_crop,Tower clocks,699,70.52932761087267
+iat_released_crop,Wall clocks,2540,75.19685039370079
+iat_released_crop,Wristwatches,643,34.3701399688958
+r50_synth2real,Alarm/Desk clocks,467,66.2384011420414
+r50_synth2real,ETC,264,56.69191919191919
+r50_synth2real,Graphic/Illustrated,59,68.36158192090396
+r50_synth2real,Post clocks,575,73.44927536231882
+r50_synth2real,Tower clocks,699,70.9585121602289
+r50_synth2real,Wall clocks,2540,70.81364829396325
+r50_synth2real,Wristwatches,643,28.045619491964747
+cnxt_crop,Alarm/Desk clocks,467,56.38829407566024
+cnxt_crop,ETC,264,45.7070707070707
+cnxt_crop,Graphic/Illustrated,59,61.016949152542374
+cnxt_crop,Post clocks,575,64.92753623188405
+cnxt_crop,Tower clocks,699,64.61611826418692
+cnxt_crop,Wall clocks,2540,64.22572178477691
+cnxt_crop,Wristwatches,643,22.965266977708655
+r50_crop_ls,Alarm/Desk clocks,467,55.6745182012848
+r50_crop_ls,ETC,264,45.07575757575758
+r50_crop_ls,Graphic/Illustrated,59,64.40677966101694
+r50_crop_ls,Post clocks,575,64.0
+r50_crop_ls,Tower clocks,699,65.23605150214593
+r50_crop_ls,Wall clocks,2540,64.5275590551181
+r50_crop_ls,Wristwatches,643,20.839813374805598
+lrcheck_r50_1e-3,Alarm/Desk clocks,467,52.03426124197003
+lrcheck_r50_1e-3,ETC,264,42.42424242424242
+lrcheck_r50_1e-3,Graphic/Illustrated,59,66.10169491525424
+lrcheck_r50_1e-3,Post clocks,575,63.65217391304348
+lrcheck_r50_1e-3,Tower clocks,699,62.66094420600859
+lrcheck_r50_1e-3,Wall clocks,2540,61.61417322834646
+lrcheck_r50_1e-3,Wristwatches,643,20.06220839813375
+r50_crop,Alarm/Desk clocks,467,55.24625267665952
+r50_crop,ETC,264,40.782828282828284
+r50_crop,Graphic/Illustrated,59,60.45197740112995
+r50_crop,Post clocks,575,61.79710144927536
+r50_crop,Tower clocks,699,62.04101096804959
+r50_crop,Wall clocks,2540,60.34120734908136
+r50_crop,Wristwatches,643,19.440124416796266
+r50_crop_noaug,Alarm/Desk clocks,467,49.67880085653105
+r50_crop_noaug,ETC,264,34.090909090909086
+r50_crop_noaug,Graphic/Illustrated,59,57.6271186440678
+r50_crop_noaug,Post clocks,575,60.86956521739131
+r50_crop_noaug,Tower clocks,699,57.5107296137339
+r50_crop_noaug,Wall clocks,2540,58.110236220472444
+r50_crop_noaug,Wristwatches,643,16.951788491446347
+lrcheck_r50_1e-4,Alarm/Desk clocks,467,42.398286937901496
+lrcheck_r50_1e-4,ETC,264,36.36363636363637
+lrcheck_r50_1e-4,Graphic/Illustrated,59,61.016949152542374
+lrcheck_r50_1e-4,Post clocks,575,56.34782608695652
+lrcheck_r50_1e-4,Tower clocks,699,56.36623748211731
+lrcheck_r50_1e-4,Wall clocks,2540,55.59055118110236
+lrcheck_r50_1e-4,Wristwatches,643,16.329704510108865
+mbv3_crop,Alarm/Desk clocks,467,41.18486795146324
+mbv3_crop,ETC,264,31.313131313131308
+mbv3_crop,Graphic/Illustrated,59,50.28248587570621
+mbv3_crop,Post clocks,575,55.53623188405796
+mbv3_crop,Tower clocks,699,53.0281354315689
+mbv3_crop,Wall clocks,2540,51.115485564304464
+mbv3_crop,Wristwatches,643,13.996889580093313
+r18_crop,Alarm/Desk clocks,467,38.18700927908637
+r18_crop,ETC,264,30.050505050505055
+r18_crop,Graphic/Illustrated,59,49.152542372881356
+r18_crop,Post clocks,575,49.27536231884058
+r18_crop,Tower clocks,699,46.828803051979015
+r18_crop,Wall clocks,2540,46.876640419947506
+r18_crop,Wristwatches,643,12.28615863141524
+r50_crop_f50,Alarm/Desk clocks,467,38.54389721627409
+r50_crop_f50,ETC,264,27.398989898989896
+r50_crop_f50,Graphic/Illustrated,59,40.677966101694906
+r50_crop_f50,Post clocks,575,46.31884057971014
+r50_crop_f50,Tower clocks,699,46.59036719122555
+r50_crop_f50,Wall clocks,2540,44.67191601049868
+r50_crop_f50,Wristwatches,643,12.234318299637117
+r50_synthonly,Alarm/Desk clocks,467,35.974304068522486
+r50_synthonly,ETC,264,24.62121212121212
+r50_synthonly,Graphic/Illustrated,59,35.59322033898305
+r50_synthonly,Post clocks,575,48.347826086956516
+r50_synthonly,Tower clocks,699,44.77825464949928
+r50_synthonly,Wall clocks,2540,45.0
+r50_synthonly,Wristwatches,643,6.998444790046657
+smallcnn_crop,Alarm/Desk clocks,467,33.33333333333333
+smallcnn_crop,ETC,264,26.64141414141414
+smallcnn_crop,Graphic/Illustrated,59,48.58757062146892
+smallcnn_crop,Post clocks,575,45.79710144927536
+smallcnn_crop,Tower clocks,699,43.490701001430615
+smallcnn_crop,Wall clocks,2540,43.202099737532805
+smallcnn_crop,Wristwatches,643,10.730948678071538
+r50_crop_joint,Alarm/Desk clocks,467,35.90292648108493
+r50_crop_joint,ETC,264,25.757575757575758
+r50_crop_joint,Graphic/Illustrated,59,42.93785310734463
+r50_crop_joint,Post clocks,575,40.98550724637681
+r50_crop_joint,Tower clocks,699,40.24797329518359
+r50_crop_joint,Wall clocks,2540,38.55643044619422
+r50_crop_joint,Wristwatches,643,12.908242612752721
+iatft_full,Alarm/Desk clocks,467,39.0435403283369
+iatft_full,ETC,264,40.782828282828284
+iatft_full,Graphic/Illustrated,59,45.197740112994346
+iatft_full,Post clocks,575,35.53623188405797
+iatft_full,Tower clocks,699,22.317596566523605
+iatft_full,Wall clocks,2540,38.93700787401575
+iatft_full,Wristwatches,643,26.645930533955415
+iatin_crop,Alarm/Desk clocks,467,29.550321199143468
+iatin_crop,ETC,264,21.338383838383837
+iatin_crop,Graphic/Illustrated,59,37.85310734463276
+iatin_crop,Post clocks,575,36.0
+iatin_crop,Tower clocks,699,33.47639484978541
+iatin_crop,Wall clocks,2540,33.47769028871391
+iatin_crop,Wristwatches,643,10.057024364955938
+r50_crop_f25,Alarm/Desk clocks,467,16.916488222698074
+r50_crop_f25,ETC,264,12.752525252525249
+r50_crop_f25,Graphic/Illustrated,59,20.90395480225989
+r50_crop_f25,Post clocks,575,22.782608695652172
+r50_crop_f25,Tower clocks,699,21.030042918454935
+r50_crop_f25,Wall clocks,2540,23.136482939632543
+r50_crop_f25,Wristwatches,643,4.354587869362364
+iat_released_full,Alarm/Desk clocks,467,21.199143468950748
+iat_released_full,ETC,264,29.166666666666668
+iat_released_full,Graphic/Illustrated,59,22.033898305084744
+iat_released_full,Post clocks,575,12.695652173913045
+iat_released_full,Tower clocks,699,5.150214592274678
+iat_released_full,Wall clocks,2540,22.716535433070867
+iat_released_full,Wristwatches,643,15.241057542768274
+r50_full,Alarm/Desk clocks,467,11.777301927194861
+r50_full,ETC,264,12.75252525252525
+r50_full,Graphic/Illustrated,59,14.689265536723163
+r50_full,Post clocks,575,13.623188405797102
+r50_full,Tower clocks,699,7.534573199809251
+r50_full,Wall clocks,2540,13.608923884514434
+r50_full,Wristwatches,643,5.4432348367029535
+r50_crop_f10,Alarm/Desk clocks,467,4.853675945753033
+r50_crop_f10,ETC,264,3.0303030303030303
+r50_crop_f10,Graphic/Illustrated,59,8.47457627118644
+r50_crop_f10,Post clocks,575,5.449275362318841
+r50_crop_f10,Tower clocks,699,4.57796852646638
+r50_crop_f10,Wall clocks,2540,6.2204724409448815
+r50_crop_f10,Wristwatches,643,1.5033696215655779
+vlm_Qwen2-VL-2B-Instruct_full,Alarm/Desk clocks,467,0.6423982869379015
+vlm_Qwen2-VL-2B-Instruct_full,ETC,264,0.7575757575757576
+vlm_Qwen2-VL-2B-Instruct_full,Graphic/Illustrated,59,27.11864406779661
+vlm_Qwen2-VL-2B-Instruct_full,Post clocks,575,1.0434782608695654
+vlm_Qwen2-VL-2B-Instruct_full,Tower clocks,699,0.8583690987124464
+vlm_Qwen2-VL-2B-Instruct_full,Wall clocks,2540,2.047244094488189
+vlm_Qwen2-VL-2B-Instruct_full,Wristwatches,643,1.244167962674961
+vlm_Qwen2-VL-2B-Instruct_crop,Alarm/Desk clocks,467,0.6423982869379015
+vlm_Qwen2-VL-2B-Instruct_crop,ETC,264,2.272727272727273
+vlm_Qwen2-VL-2B-Instruct_crop,Graphic/Illustrated,59,3.389830508474576
+vlm_Qwen2-VL-2B-Instruct_crop,Post clocks,575,0.6956521739130435
+vlm_Qwen2-VL-2B-Instruct_crop,Tower clocks,699,0.7153075822603719
+vlm_Qwen2-VL-2B-Instruct_crop,Wall clocks,2540,1.3385826771653544
+vlm_Qwen2-VL-2B-Instruct_crop,Wristwatches,643,1.088646967340591

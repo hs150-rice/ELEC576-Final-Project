@@ -1,0 +1,53 @@
+{
+  "env": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "torch": "2.14.1+cu130",
+    "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+    "cuda_visible_devices": ""
+  },
+  "readers": {
+    "smallcnn": {
+      "params": 1892904,
+      "gflops_per_image": 5.057777664,
+      "latency_ms_bs1": 1.5510999946855009,
+      "images_per_s_bs64": 3305.033978158432
+    },
+    "mobilenet_v3_large": {
+      "params": 3041144,
+      "gflops_per_image": 0.42830016,
+      "latency_ms_bs1": 6.620200001634657,
+      "images_per_s_bs64": 7692.030339299496
+    },
+    "resnet18": {
+      "params": 11213448,
+      "gflops_per_image": 3.627196416,
+      "latency_ms_bs1": 2.801099995849654,
+      "images_per_s_bs64": 7314.285707473755
+    },
+    "resnet50": {
+      "params": 23655560,
+      "gflops_per_image": 8.174567424,
+      "latency_ms_bs1": 6.523399992147461,
+      "images_per_s_bs64": 2267.53352599558
+    },
+    "convnext_tiny": {
+      "params": 27875496,
+      "gflops_per_image": 8.90963712,
+      "latency_ms_bs1": 5.549900000914931,
+      "images_per_s_bs64": 2089.0523865865584
+    },
+    "iat": {
+      "params": 48507736,
+      "gflops_per_image": 16.351527128,
+      "latency_ms_bs1": 13.997800007928163,
+      "images_per_s_bs64": 1116.3245015081734
+    }
+  },
+  "detector": {
+    "name": "fasterrcnn_resnet50_fpn_v2",
+    "params": 43712278,
+    "gflops_per_512px_image": 560.741458944,
+    "latency_ms_fp32_512px": 31.53530000417959
+  }
+}

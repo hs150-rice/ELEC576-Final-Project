@@ -1,0 +1,46 @@
+{
+  "name": "vlm_Qwen2-VL-2B-Instruct_crop",
+  "config": {
+    "model": "Qwen/Qwen2-VL-2B-Instruct",
+    "view": "crop",
+    "rule": "top",
+    "folds": "test",
+    "bs": 16,
+    "side": 448,
+    "full_side": 768,
+    "limit": 0,
+    "name": ""
+  },
+  "params": 2208985600,
+  "prompt": "What time is being shown? Please respond only with the time as hours and minutes in HH:MM format.",
+  "seconds": 378.04416380000475,
+  "images_per_second": 13.879330783098137,
+  "peak_gpu_gb": 5.774022144,
+  "test": {
+    "n": 5247,
+    "hour": 11.663807890222985,
+    "minute": 7.2803506765770925,
+    "full": 1.162569087097389,
+    "full_total": 1.219744615971031,
+    "mae_hour": 2.7695826186392223,
+    "mae_minute": 14.363826948732608,
+    "mae_total": 166.08671621879168,
+    "hour_S": 20.37354678864113,
+    "minute_S": 12.84543548694492,
+    "full_S": 2.115494568324757,
+    "swap_errors": 0.952925481227368,
+    "hour_off_by_one_with_minute_right": 1.5246807699637888,
+    "minute_exact": 4.802744425385934,
+    "minute_tol2": 10.729940918620164,
+    "full_tol2": 1.7343243758338098,
+    "mae_total_S": 108.70611778158948,
+    "unparsed_share": 0.01905850962454736
+  },
+  "env": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "torch": "2.14.1+cu130",
+    "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+    "cuda_visible_devices": ""
+  }
+}

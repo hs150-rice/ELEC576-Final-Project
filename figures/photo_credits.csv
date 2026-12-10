@@ -1,0 +1,7 @@
+idx,source,image_name,license,license_url,source_url,figure
+1848,coco2017,000000517417.jpg,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,https://cocodataset.org/,fig6_gradcam
+44,coco2017,000000006451.jpg,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,https://cocodataset.org/,fig6_gradcam
+1292,coco2017,000000363505.jpg,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,https://cocodataset.org/,fig6_gradcam
+1351,coco2017,000000382564.jpg,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,https://cocodataset.org/,fig6_gradcam
+2705,OpenImages,2d69cd69d4d3bf6c.jpg,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,https://storage.googleapis.com/openimages/web/index.html,fig1_pipeline
+1552,coco2017,000000437958.jpg,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,https://cocodataset.org/,fig1_pipeline
